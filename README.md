@@ -2,7 +2,9 @@
 
 This n8n workflow automatically captures voice memos or text messages sent to a Telegram bot, transcribes audio using Google Gemini, evaluates actions autonomously via Groq LLM tool calling, and executes operations across Google Workspace apps (Google Sheets, Google Docs, and Gmail).
 
+ ![Image Alt]([image_url](https://github.com/mohitsandhu-AI/n8n-AI-Workflow/blob/bf214bbebe58f48b2482251446f012850423064a/Screenshot%202026-08-29%20141727.png))
 ---
+
 
 ## 🎯 Goal & Problem Solved
 
