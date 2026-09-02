@@ -25,11 +25,6 @@ This n8n workflow automatically captures voice memos or text messages sent to a 
 | Metric | Manual Process (Traditional) | Automated AI Workflow (n8n) | Total Operational Impact |
 | :--- | :--- | :--- | :--- |
 | **Daily Workload (100 Tasks/day)** | **5 Hours of Manual Work** | **< 15 Minutes Total** | **Compresses 5 hours into 15 mins** |
-| **Weekly Operations (500 Tasks/wk)** | **~25 Working Hours** | **< 1.5 Hours Total** | Reclaims **~23.5 hours/week** per team |
-| **Annual Operations (25,000 Tasks/yr)**| **~1,250 Working Hours** | **< 70 Hours Total** | Reclaims **over 140 full working days/year** |
-| **Single Task Speed** | ~3 minutes per task | **< 10 seconds** | **> 94% faster execution** |
-| **User Input Effort** | Manual typing & app-switching | Hands-free Telegram voice note | Zero desktop dependency |
-
 ---
 
 ## ⚙️ What This Workflow Does
